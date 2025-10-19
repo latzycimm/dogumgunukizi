@@ -1,2 +1,2 @@
-# dogumgunukizi
-dogum gunun kutlu olsun abim
+# Dogumgunu-Kizi
+Dogum günün kutlu olsun abisinin güzeli
